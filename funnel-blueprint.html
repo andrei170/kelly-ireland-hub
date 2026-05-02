@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Kelly · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Kelly Ireland by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Kelly">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @tinyplumbergirl by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Kelly · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Kelly Ireland</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> - Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @tinyplumbergirl IG (12K) ───────────────────────┐
+├── @tpgmechanical secondary IG ─────────────────────┤
+├── CBS Philadelphia / DelCo / podcast features ────┤
+├── LinkedIn (industry, female plumber search) ─────┤
+├── Facebook (TPG Mechanical LLC + personal) ───────┤
+└── Google search &quot;TPG Mechanical&quot; / &quot;Tiny Plumber&quot; ┘
+                              ↓
+                LINKTREE / IG BIO ROUTER
+                              ↓
+       ┌──── TRADESWOMAN OPERATOR ROADMAP ─────┐
+       │     (PDF lead magnet · 8 pages · 4 min) │
+       │     Captures email + segments by stage  │
+       └────────────────────┬────────────────────┘
+                            ↓
+                  ┌─────────┴─────────┐
+                  ↓                   ↓
+          Licensed + ready     Apprentice / pre-trade
+          (Cohort-ready)       (Foundations pool)
+                  ↓                   ↓
+          MENTORSHIP APPLY     6-TOUCH SEGMENTED NURTURE
+          (Typeform · 4 min)   (Welcome flow, 14 days)
+                  ↓                   ↓
+          TINY PLUMBER GIRL    Routed back to apply
+          OPERATOR MENTORSHIP  when license / hours condition met
+          ($2K standard / $5K w/ 1:1 + book review)
+                  ↓
+          COHORT MEMBER NURTURE
+          (Implementation accountability + alumni access)
+                  ↓
+          QUALIFIED 1:1 APPLICANT
+          (6-12 months downstream)
+                  ↓
+          1:1 MENTORSHIP
+          ($7K-$15K, future high-tier layer)
+
+PARALLEL TRACK (Bottleneck #3)
+GOOGLE SEARCH &quot;TPG MECHANICAL&quot; → tpgmechanical.com one-pager
+                                  → residential service lead form (book Kelly's truck)
+                                  → footer link to mentorship + shop
+
+PARALLEL TRACK (existing)
+tinyplumbergirl.shop merch → email capture on cart
+                              → cross-sell into mentorship list
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tiny Plumber Girl Operator Mentorship landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Webflow / static HTML</td>
+</tr>
+<tr>
+<td>VSL hero asset (4-6 min preview)</td>
+<td>1</td>
+<td>AG1 + Kelly</td>
+<td>iPhone / Sony ZV-E10 + Riverside</td>
+</tr>
+<tr>
+<td>Stripe + payment + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Day-1 placeholder VSL (She Builds podcast embed)</td>
+<td>1</td>
+<td>AG1</td>
+<td>YouTube embed <code>b3SCW7vjGxU</code></td>
+</tr>
+<tr>
+<td>Pixel + GA4 tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>Tradeswoman Operator Roadmap PDF</td>
+<td>2</td>
+<td>AG1 + Kelly</td>
+<td>Canva PDF + ConvertPro form</td>
+</tr>
+<tr>
+<td>6-touch segmented nurture</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Linktree / IG bio router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>14-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>TPG Mechanical one-page service site</td>
+<td>2</td>
+<td>AG1</td>
+<td>Static HTML on tpgmechanical.com</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll batch</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>Local studio + on-site</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Kelly</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>Podcast pivot - "Tiny Plumber Girl - The Full Story" mini-series</td>
+<td>3</td>
+<td>AG1 + Kelly</td>
+<td>Riverside + Final Cut Pro</td>
+</tr>
+<tr>
+<td>Cohort #1 launch (8-12 weeks)</td>
+<td>3</td>
+<td>Kelly + AG1 ops</td>
+<td>Kajabi or Skool community</td>
+</tr>
+<tr>
+<td>Optional: Meta + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Cohort host:</strong> Kajabi (preferred - all-in-one) or Skool (lighter community-first option)</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Kajabi (speed)</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for trades / creator audiences) or Kajabi-native</li>
+<li><strong>Lead magnet hosting:</strong> ConvertKit Forms or Beehiiv landing</li>
+<li><strong>Service-side site:</strong> static HTML / Next.js on tpgmechanical.com (cheapest, fastest)</li>
+<li><strong>Payment:</strong> Stripe (cohort) + Whop (alternative if community-first model preferred)</li>
+<li><strong>Video host:</strong> YouTube (long-form + embed) + Wistia (cohort-internal video) + Loom (1:1 personal video reviews)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> Kit-native or HubSpot Free</li>
+<li><strong>Community / Cohort delivery:</strong> Skool (preferred - low overhead) or Circle</li>
+<li><strong>Scheduling:</strong> Calendly (default) for the optional 1:1 office hours</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear if needed</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Lead magnet form → Email - ConvertKit form triggers welcome sequence on PDF download</li>
+<li>Email → Cohort apply - Kit triggers Typeform application on warm-tag firing</li>
+<li>Application → Cohort enrolment - Stripe webhook into Kajabi / Skool seat assignment</li>
+<li>Cohort → 1:1 mentorship - cohort graduates routed to Calendly + Stripe checkout for high-tier</li>
+<li>tpgmechanical.com lead form - sends to Kelly's phone (484-802-6662) + Kit list (segmented "service lead")</li>
+<li>Shopify shop - adds buyer to Kit list with "merch buyer" tag for cross-sell to mentorship</li>
+<li>All events → GA4 + Meta Pixel via GTM - captures full funnel attribution for the future paid layer</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Kelly:</strong> filming (VSL + photoshoot day), monthly group calls in cohort, 1:1 office hours, top-line decisions on copy + brand, the half-day photo batch</li>
+<li><strong>AG1 (Andrei):</strong> everything else - landing-page build, lead-magnet design, email writing, automation setup, cohort backend setup, weekly reporting, optional ads management</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>VSL filming delays</strong> - use She Builds Show podcast embed (<code>b3SCW7vjGxU</code>) as Day-1 placeholder; replace with custom 4-6 min VSL by end of Phase 1</li>
+<li><strong>Cohort #1 under-fills</strong> - Day 1 cohort caps at 25 but launches with as few as 8 paying seats; alumni-build matters more than size for the first cycle</li>
+<li><strong>Bandwidth crunch (mom + service biz)</strong> - all weekly group calls batched on a single weekday; 1:1 office hours capped at 4/week and 30 min each</li>
+<li><strong>TPG Mechanical service-leads conflict</strong> - the new tpgmechanical.com one-pager filters by ZIP - only Lansdowne PA leads route to Kelly; out-of-area routes to a "wait list / referral partner" form</li>
+<li><strong>Brand-colour ambiguity</strong> - locked on Day 1 once the kickoff call confirms the live palette directly from Kelly (Shopify shop bot-protection blocked the build-time fetch)</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 - Tiny Plumber Girl Operator Mentorship landing live - 8+ Cohort #1 seats sold in first 30 days</li>
+<li>Phase 2 - 500+ PDF downloads - 8-12% IG-to-email conversion - tpgmechanical.com generating 2-5 service leads/mo</li>
+<li>Phase 3 - 30+ short-form posts shipped - mini-series episode 1 published - photoshoot batch banked</li>
+<li>Phase 4 (optional, if Kelly opts in) - Meta CPL under $25 - ROAS 3x by week 12</li>
+<li>Year-1 floor target - $65-165K incremental on top of existing TPG Mechanical service revenue and shop sales</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-02 &middot; Built for @tinyplumbergirl</div>
+  </footer>
+</article>
+
+</body>
+</html>
